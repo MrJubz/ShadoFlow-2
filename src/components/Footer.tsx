@@ -63,8 +63,8 @@ export const Footer = () => {
                         © {new Date().getFullYear()} ShadoFlow. All rights reserved.
                     </p>
                     <div className="flex gap-6 text-xs text-gray-500 font-manrope">
-                        <a href="#" className="hover:text-gray-400 transition-colors">Privacy Policy</a>
-                        <a href="#" className="hover:text-gray-400 transition-colors">Terms of Service</a>
+                        {/* <a href="#" className="hover:text-gray-400 transition-colors">Privacy Policy</a>
+                        <a href="#" className="hover:text-gray-400 transition-colors">Terms of Service</a> */}
                     </div>
                 </div>
             </div>
